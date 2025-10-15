@@ -1,0 +1,21 @@
+# Ignore node_modules
+node_modules/
+
+# Ignore build output
+dist/
+build/
+out/
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore log files
+*.log
+
+# Ignore specific files that may have formatting issues
+CHANGELOG.md
+LICENSE.md
+
+# Ignore files with complex formatting
+**/可视化流程图.md
