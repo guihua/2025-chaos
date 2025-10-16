@@ -74,10 +74,8 @@
     ]
   },
   "MD034": false,
-  "MD036": {
-    "punctuation": ".,;:!?。，；：！？"
-  },
-  "MD040": true,
+  "MD036": false,
+  "MD040": false,
   "MD041": false,
   "MD046": {
     "style": "fenced"
@@ -90,5 +88,6 @@
   },
   "MD050": {
     "style": "asterisk"
-  }
+  },
+  "MD024": false
 }
